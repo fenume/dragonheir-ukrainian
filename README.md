@@ -1,44 +1,37 @@
 # Dragonheir: Silent Gods — Ukrainian Localization
 
-Community Ukrainian translation for **Dragonheir: Silent Gods** (UI, heroes, skills, buffs, bosses, monsters, items, equipment, and artifacts), translated from English with Russian context hints where helpful.
+Community Ukrainian translation for **Dragonheir: Silent Gods** (UI, heroes, skills, buffs, bosses, monsters, items, equipment, artifacts, quests, events, server names, and dialogues), translated directly from English with Russian context hints for grammatical accuracy.
 
 **Fan site:** https://dslr.77755777.xyz
 
 ## Branches
 
-- **`main`** — translated JSON files:
-  - `tables/*.json` — 14 per-table localization files (73,141 localized fields)
-  - `tm.json` — deduplicated translation memory (27,151 unique EN → UK entries)
-- **`bin`** — compiled binary `.bin` tables matching the game's SGR binary data format (`sgr_bindata/lang/uk/AB/*.bin`)
+- **`main`** — translated JSON tables (`uk/<folder>/*.json`, 6,288 mirrored files across `AB` and `A1`–`A12`)
+- **`bin`** — compiled binary `.bin` tables matching the game's SGR binary data format (`sgr_bindata/lang/uk/<folder>/*.bin`)
 
-## Coverage
+## Included Folders
 
-| Group | Unique Strings | Coverage |
+| Folder | Files | Coverage |
 | --- | ---: | ---: |
-| UI Core (`UITextContent`, `FunctionLangData`, `ErrorCodeData`, `ResourceData`) | 2,366 | 100.0% |
-| System & UI Strings (`LangData`, `diff@LangData`) | 7,850 | 100.0% |
-| Heroes (`UnitData`, `UnitCardData`, `OrientationData`) | 1,242 | 100.0% |
-| Buffs (`*BuffData`) | 1,820 | 100.0% |
-| Bosses & Monsters (`*MonsterData`) | 1,406 | 100.0% |
-| Skills (`*SpellData`) | 6,555 | 100.0% |
-| Items & Equipment (`*ItemData`, `EquipmentData`, `EquipmentSuiteData`) | 7,890 | 100.0% |
+| `AB` | 3,285 | 100.0% |
+| `A1` | 482 | 100.0% |
+| `A2` | 264 | 100.0% |
+| `A3` | 245 | 100.0% |
+| `A4` | 258 | 100.0% |
+| `A5` | 268 | 100.0% |
+| `A6` | 236 | 100.0% |
+| `A7` | 219 | 100.0% |
+| `A8` | 219 | 100.0% |
+| `A9` | 242 | 100.0% |
+| `A10` | 194 | 100.0% |
+| `A11` | 188 | 100.0% |
+| `A12` | 188 | 100.0% |
+| **Total** | **6,288** | **100.0%** |
 
-## Included Tables (`tables/`)
+## Notes
 
-- `UITextContent.json` (18,122 rows)
-- `LangData.json` (8,565 rows)
-- `SpellData.json` (7,772 rows)
-- `ItemData.json` (6,651 rows)
-- `MonsterData.json` (4,711 rows)
-- `BuffData.json` (2,244 rows)
-- `EquipmentData.json` (1,850 rows)
-- `EquipmentSuiteData.json` (154 rows)
-- `UnitData.json` (443 rows)
-- `UnitCardData.json` (383 rows)
-- `FunctionLangData.json` (387 rows)
-- `ResourceData.json` (174 rows)
-- `OrientationData.json` (55 rows)
-- `ErrorCodeData.json` (32 rows)
+- Ambiguous English terms (such as `Store` → `Крамниця` / `Зберегти` and `Display` → `Екран` / `Показати`) are resolved in place inside the tables.
+- Source `en/` and `ru/` folders are excluded via `.gitignore`.
 
 ## Links
 
